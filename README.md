@@ -2,7 +2,7 @@
 vishnu
 swe. mostly web/native apps/automations.
 
-now   <a href="https://github.com/zeus-12/ral">ral</a>    free, open-source raycast alternative for macOS, with ai assistant, on-device dictation, window switching &amp; more
+now   <a href="https://github.com/zeus-12/ral">ral</a>    raycast alternative for macOS, with ai assistant, on-device dictation, window switching &amp; more
       <a href="https://github.com/zeus-12/plan">plan</a>   agentic ide w comment on any chat, diff, file, worktree support &amp; more
       <a href="https://github.com/zeus-12/uxie">uxie</a>   pdf reader w notes, collab &amp; llms
 
